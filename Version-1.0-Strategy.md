@@ -3,8 +3,16 @@
 - **Spec Status**: Draft
 
 # 1. Overview
+A LamPy is a PyTorch Framework for researcher and developer.  
+This framework allow us to improve developing speed for DeepLearning projects  
 
-## 1.1 Narrative
+## 1.1 Goals / Non-Goals
+**Goals**  
+- execute `lampy new <repository-name>` and create Pytorch template.
+- customize template type. (e.g. `cv`, `nlp`)
+
+**Non-Goals**  
+- Do not offer specific models. (e.g. Xception, BERT)
 
 ## 1.2 What is shipping in v1
 
