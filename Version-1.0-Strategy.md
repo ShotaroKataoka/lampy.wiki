@@ -8,7 +8,7 @@ This framework allow us to improve developing speed for DeepLearning projects
 
 ## 1.1 Goals / Non-Goals
 **Goals**  
-- execute `lampy new <repository-name>` and create Pytorch template.
+- execute `lampy new <repository-name>` and create new Pytorch template.
 - customize template type. (e.g. `cv`, `nlp`)
 
 **Non-Goals**  
